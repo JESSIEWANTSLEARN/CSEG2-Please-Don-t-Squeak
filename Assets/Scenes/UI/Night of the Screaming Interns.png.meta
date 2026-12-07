@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: e796c609b46e21544ba6e2927bb9bdd2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5752506366706256005
+    second: Night of the Screaming Interns_0
+  - first:
+      213: -7475335956253572048
+    second: Night of the Screaming Interns_1
+  - first:
+      213: -6391590755780678222
+    second: Night of the Screaming Interns_2
+  - first:
+      213: 2306483790391424197
+    second: Night of the Screaming Interns_3
+  - first:
+      213: -8813072648711296681
+    second: Night of the Screaming Interns_4
+  - first:
+      213: 4683629281634395399
+    second: Night of the Screaming Interns_5
+  - first:
+      213: 7171235592381249487
+    second: Night of the Screaming Interns_6
+  - first:
+      213: 5606099611063930495
+    second: Night of the Screaming Interns_7
+  - first:
+      213: 8801011846939167100
+    second: Night of the Screaming Interns_8
+  - first:
+      213: -1076283656969116070
+    second: Night of the Screaming Interns_9
+  - first:
+      213: 2297989669842049494
+    second: Night of the Screaming Interns_10
+  - first:
+      213: 7342488732091431780
+    second: Night of the Screaming Interns_11
+  - first:
+      213: 513619875668672027
+    second: Night of the Screaming Interns_12
+  - first:
+      213: -3118174130658707924
+    second: Night of the Screaming Interns_13
+  - first:
+      213: -2787753546793606620
+    second: Night of the Screaming Interns_14
+  - first:
+      213: 2178532899295301295
+    second: Night of the Screaming Interns_15
+  - first:
+      213: 7987884495300359294
+    second: Night of the Screaming Interns_16
+  - first:
+      213: -8348003258600319689
+    second: Night of the Screaming Interns_17
+  - first:
+      213: -7795349903378350236
+    second: Night of the Screaming Interns_18
+  - first:
+      213: 6904807467358328983
+    second: Night of the Screaming Interns_19
+  - first:
+      213: 6403918483842135612
+    second: Night of the Screaming Interns_20
+  - first:
+      213: -5455212841525463330
+    second: Night of the Screaming Interns_21
+  - first:
+      213: -5788564526123122190
+    second: Night of the Screaming Interns_22
+  - first:
+      213: -991247094561264804
+    second: Night of the Screaming Interns_23
+  - first:
+      213: -4259181339267594498
+    second: Night of the Screaming Interns_24
+  - first:
+      213: 7469711518270004373
+    second: Night of the Screaming Interns_25
+  - first:
+      213: -1133519196649962184
+    second: Night of the Screaming Interns_26
+  - first:
+      213: 435066055480874022
+    second: Night of the Screaming Interns_27
+  - first:
+      213: 7361848873211809433
+    second: Night of the Screaming Interns_28
+  - first:
+      213: 7807029571018904946
+    second: Night of the Screaming Interns_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1824
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58803bbff0205df40800000000000000
+      internalID: 5752506366706256005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_1
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 376
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0340dc6cd85424890800000000000000
+      internalID: -7475335956253572048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bda50c52128c47a0800000000000000
+      internalID: -6391590755780678222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_3
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 377
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c43a7e79c6420020800000000000000
+      internalID: 2306483790391424197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 284
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7592ad1ae1da1b580800000000000000
+      internalID: -8813072648711296681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_5
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 263
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705af6744089ff040800000000000000
+      internalID: 4683629281634395399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_6
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 259
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7b584c6c8558360800000000000000
+      internalID: 7171235592381249487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_7
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 245
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ecbe4d4eddccd40800000000000000
+      internalID: 5606099611063930495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 239
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7940d025a9732a70800000000000000
+      internalID: 8801011846939167100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 234
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a562cc467b54011f0800000000000000
+      internalID: -1076283656969116070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 225
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9d370fd6914ef10800000000000000
+      internalID: 2297989669842049494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_11
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 228
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b3e938992c5e560800000000000000
+      internalID: 7342488732091431780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 212
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ebfce3e8eb02700800000000000000
+      internalID: 513619875668672027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_13
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 221
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26764226250ab4d0800000000000000
+      internalID: -3118174130658707924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_14
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 202
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422280a5be8ef49d0800000000000000
+      internalID: -2787753546793606620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_15
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 213
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae8ff92124bb3e10800000000000000
+      internalID: 2178532899295301295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_16
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 205
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e747a3970aaaade60800000000000000
+      internalID: 7987884495300359294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_17
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 191
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7351353144fe52c80800000000000000
+      internalID: -8348003258600319689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 197
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ff14d709a51d390800000000000000
+      internalID: -7795349903378350236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 186
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7989b5eeecdc2df50800000000000000
+      internalID: 6904807467358328983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_20
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 183
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36f7ff7ee94fd850800000000000000
+      internalID: 6403918483842135612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_21
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6b9b6d2d03b44b0800000000000000
+      internalID: -5455212841525463330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_22
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 178
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1010d8b33eaafa0800000000000000
+      internalID: -5788564526123122190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_23
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 174
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ba904f4026e32f0800000000000000
+      internalID: -991247094561264804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 148
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef68bf6532954e4c0800000000000000
+      internalID: -4259181339267594498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_25
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c9025bc0fb9a760800000000000000
+      internalID: 7469711518270004373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_26
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835c799db4ee440f0800000000000000
+      internalID: -1133519196649962184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_27
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 5
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62494cab54aa90600800000000000000
+      internalID: 435066055480874022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_28
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 0
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e46e1ab8a8a2660800000000000000
+      internalID: 7361848873211809433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Night of the Screaming Interns_29
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2755d8b0804285c60800000000000000
+      internalID: 7807029571018904946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Night of the Screaming Interns_0: 5752506366706256005
+      Night of the Screaming Interns_1: -7475335956253572048
+      Night of the Screaming Interns_10: 2297989669842049494
+      Night of the Screaming Interns_11: 7342488732091431780
+      Night of the Screaming Interns_12: 513619875668672027
+      Night of the Screaming Interns_13: -3118174130658707924
+      Night of the Screaming Interns_14: -2787753546793606620
+      Night of the Screaming Interns_15: 2178532899295301295
+      Night of the Screaming Interns_16: 7987884495300359294
+      Night of the Screaming Interns_17: -8348003258600319689
+      Night of the Screaming Interns_18: -7795349903378350236
+      Night of the Screaming Interns_19: 6904807467358328983
+      Night of the Screaming Interns_2: -6391590755780678222
+      Night of the Screaming Interns_20: 6403918483842135612
+      Night of the Screaming Interns_21: -5455212841525463330
+      Night of the Screaming Interns_22: -5788564526123122190
+      Night of the Screaming Interns_23: -991247094561264804
+      Night of the Screaming Interns_24: -4259181339267594498
+      Night of the Screaming Interns_25: 7469711518270004373
+      Night of the Screaming Interns_26: -1133519196649962184
+      Night of the Screaming Interns_27: 435066055480874022
+      Night of the Screaming Interns_28: 7361848873211809433
+      Night of the Screaming Interns_29: 7807029571018904946
+      Night of the Screaming Interns_3: 2306483790391424197
+      Night of the Screaming Interns_4: -8813072648711296681
+      Night of the Screaming Interns_5: 4683629281634395399
+      Night of the Screaming Interns_6: 7171235592381249487
+      Night of the Screaming Interns_7: 5606099611063930495
+      Night of the Screaming Interns_8: 8801011846939167100
+      Night of the Screaming Interns_9: -1076283656969116070
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

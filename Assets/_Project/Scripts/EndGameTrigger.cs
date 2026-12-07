@@ -3,22 +3,20 @@ using UnityEngine.SceneManagement;
 
 public class EndGameTrigger : MonoBehaviour
 {
-    public bool isExit = true; // Check = Win (Exit), Uncheck = Defeat (Anomaly)
+    public bool isExit = true; // Checked = VictoryScene, Unchecked = GameOverScene
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
 
+        Time.timeScale = 1f;
         if (isExit)
         {
-            Debug.Log("VICTORY! Escaped the hypermarket before 6:00 AM!");
+            SceneManager.LoadScene("VictoryScene");
         }
         else
         {
-            Debug.Log("GAME OVER! Caught by an anomaly!");
+            SceneManager.LoadScene("GameOverScene");
         }
-
-        // Restarts the current scene so you can immediately play again
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
