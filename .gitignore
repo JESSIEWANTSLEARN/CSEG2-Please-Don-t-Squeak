@@ -8,6 +8,14 @@
 /[Uu]ser[Ss]ettings/
 /[Mm]emoryCaptures/
 /[Rr]ecordings/
+[Ee]xported[Oo]bj/
+.consulo/
+
+# Asset Store & generated temporary Unity files
+[Aa]ssets/AssetStoreTools*
+[Aa]utogenerated*
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+InitTestScene*.unity*
 
 # Visual Studio / VS Code / Rider caches
 .vs/
@@ -23,15 +31,20 @@
 *.user
 *.userprefs
 *.pidb
+*.pidb.meta
 *.booproj
 *.svd
 *.pdb
+*.pdb.meta
 *.mdb
+*.mdb.meta
 *.opendb
 *.VC.db
+*.sln.docstates
 
 # Unity crashes & exports
 sysinfo.txt
+*.stackdump
 *.apk
 *.aab
 *.unitypackage
