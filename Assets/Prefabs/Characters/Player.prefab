@@ -84,12 +84,12 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: ec47f75fe8aff1644ac73998f4ad31b5, type: 3}
+  m_Sprite: {fileID: 6009552058926679789, guid: 7851b36c51cd5d347ae2532b30da8f65, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.6, y: 3.56}
+  m_Size: {x: 0.8657143, y: 1.4828571}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -156,17 +156,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.5}
+  m_Offset: {x: 0, y: -0.35}
   m_SpriteTilingProperty:
-    border: {x: 0, y: 0.03125, z: 0, w: 0.9375}
-    pivot: {x: 0.5, y: 0}
-    oldSize: {x: 0.65625, y: 1.5}
-    newSize: {x: 1.6, y: 3.56}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.8657143, y: 1.4828571}
+    newSize: {x: 0.8657143, y: 1.4828571}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.65625, y: 1}
+  m_Size: {x: 0.6, y: 0.7}
   m_EdgeRadius: 0
 --- !u!114 &9058974472269715668
 MonoBehaviour:
@@ -181,3 +181,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMove
   speed: 5
+  walkFrames:
+  - {fileID: 7359400931770593528, guid: 7851b36c51cd5d347ae2532b30da8f65, type: 3}
+  - {fileID: 6009552058926679789, guid: 7851b36c51cd5d347ae2532b30da8f65, type: 3}
+  - {fileID: 1756223158686705803, guid: 7851b36c51cd5d347ae2532b30da8f65, type: 3}
+  - {fileID: 1930925689540237434, guid: 7851b36c51cd5d347ae2532b30da8f65, type: 3}
+  idleFrameIndex: 1
+  walkFps: 8
