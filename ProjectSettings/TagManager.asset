@@ -3,7 +3,9 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Enemy
+  - Exit
   layers:
   - Default
   - TransparentFX
@@ -52,6 +54,9 @@ TagManager:
     locked: 0
   - name: Player
     uniqueID: 4073351583
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 2077138627
     locked: 0
   m_RenderingLayers:
   - Default
