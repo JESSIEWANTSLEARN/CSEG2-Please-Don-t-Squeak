@@ -7147,7 +7147,7 @@ Transform:
   m_GameObject: {fileID: 1354394877}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.75, z: 0}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -119834,6 +119834,7 @@ GameObject:
   - component: {fileID: 1920717299}
   - component: {fileID: 1920717298}
   - component: {fileID: 1920717302}
+  - component: {fileID: 1920717303}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -120004,6 +120005,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMove
   MoveSpeed: 5
+--- !u!114 &1920717303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1920717297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3a61f7c1c9e0d846afe935561c46296, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerFlashlight
+  flashlight: {fileID: 1354394879}
+  PlayerSpotLight: {fileID: 2074093545}
+  followMouse: 0
 --- !u!1 &2074093543
 GameObject:
   m_ObjectHideFlags: 0
@@ -120015,7 +120031,7 @@ GameObject:
   - component: {fileID: 2074093544}
   - component: {fileID: 2074093545}
   m_Layer: 0
-  m_Name: Spot Light 2D
+  m_Name: PlayerSpotLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -120060,7 +120076,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000018e8d32b18961f6bbc2977a9f69caf2c39ece7bi
+  m_ApplyToSortingLayers: 9f69caf2018e8d32i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
